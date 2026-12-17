@@ -1,0 +1,13 @@
+# secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# local vector store and database (rebuilt when the app runs)
+data/chroma_db/
+data/*.db
